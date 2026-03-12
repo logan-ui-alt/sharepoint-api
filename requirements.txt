@@ -1,0 +1,4 @@
+flask
+office365-rest-python-client
+python-dotenv
+gunicorn
